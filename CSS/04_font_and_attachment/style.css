@@ -1,0 +1,11 @@
+.font{
+    font-family:'Times New Roman', Times, serif;
+    font-style: normal;
+    font-weight: 100;
+}
+
+.font1{
+    font-family: "Roboto",sans-serif;
+    font-style: normal;
+    font-weight: 200;
+}

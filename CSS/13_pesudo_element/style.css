@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.heading::before{
+    content:"!!";
+}
+
+.btn{
+    background-color: teal;
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;
+    border: none;
+    font-size: 20px;
+    position:relative;
+}
+
+.btn::after{
+    content: "NEW";
+    background-color: brown;
+    border-radius: 12px;
+    font-size: 18px;
+    top: -5px;
+    position: absolute;
+}

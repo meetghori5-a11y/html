@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 700px;
+    width:800px;
+    border: 1px solid black;
+    margin: 50px auto;
+    display: grid;
+      grid-template-areas:
+    "hdr hdr hdr hdr"
+    "sbr main main main"
+    "sbr main main main"
+    "ftr ftr ftr ftr";
+}
+
+.box{
+    border: 1px solid black;
+}
+
+#box1{
+    grid-area: hdr;
+    background-color: aquamarine;
+}
+
+#box2{
+    grid-area: main;
+    background-color: aquamarine;
+}
+#box3{
+    grid-area: sbr;
+    background-color: turquoise;
+}
+
+#box4{
+    grid-area: ftr;
+    background-color: teal;
+}

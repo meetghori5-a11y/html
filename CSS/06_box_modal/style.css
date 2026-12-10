@@ -1,0 +1,18 @@
+.container{
+    background-color: cadetblue;
+    height: 800px;
+    width: 800px;
+    margin: auto;
+    border: 2px solid black;
+    padding: 10px;
+    align-content: center;
+
+}
+
+.box{
+    height: 400px;
+    width: 400px;
+    background-color:chocolate;
+    margin: auto;
+    border: 2px solid black;
+}

@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+span {
+  font-size: 30px;
+  color: red;
+  height: 100px;
+  width: 200px;
+  border: 2px solid black;
+  display: block;
+}
+
+div {
+  border: 2px solid black;
+  height: 100px;
+  width: 200px;
+  margin: 10px;
+  display: inline-block;
+}
+
+.bike {
+  height: 500px;
+  width: 500px;
+  object-fit: cover;
+}
+
+.bike-1 {
+  /*     display: none;*/
+}
+
+.bike-2 {
+  visibility: hidden;
+}

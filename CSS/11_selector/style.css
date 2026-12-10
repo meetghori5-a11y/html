@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.class {
+  color: red;
+  font-size: 20px;
+}
+
+#idselector {
+  color: blue;
+  font-size: 30px;
+}
+
+.element {
+  color: green;
+  font-size: 16px;
+}
+
+.heading-1,
+.heading-2 {
+  color: orange;
+  font-size: 40px;
+}
+
+.pseudo::first-letter/* first-line , before , after , selection , placeholder */ {
+  color: purple;
+  font-size: 24px;
+}
+
+input::placeholder {
+  color: red;
+  font-size: 15px;
+}
+
+.pseudo-class:active/* :hover , focus */ {
+  color: rgb(5, 191, 91);
+  font-size: 18px;
+}
+
+.pseudoclass:focus {
+  border: 2px solid rgb(255, 4, 4);
+  outline: auto;
+  background-color: rgb(5, 191, 91);
+}
+
+a:link {
+  color: blue;
+  text-decoration: none;
+}
+
+a:visited {
+  color: purple;
+}
+
+li:first-child/* last-child , nth-child() ,nth-of-type(), first-of-type , last-of-type , only-child */ {
+  color: red;
+}
+
+div p/* div p , div>p , div+p , div~p */{
+  background-color: rgb(5, 191, 91);
+}

@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 700px;
+  width: 700px;
+  border: 1px solid black;
+  margin: 10px auto;
+}
+.box {
+  height: 200px;
+  width: 200px;
+  border: 1px solid black;
+  transition: 2s all ease-in-out;
+  animation-name: box;
+  animation-duration: 5s;
+  background-color: aquamarine;
+  animation-iteration-count: 2;
+  animation-delay: 1ms;
+  animation-play-state: running;
+}
+
+@keyframes box {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(500px, 0);
+  }
+  50% {
+    transform: translate(500px, 500px);
+  }
+  75% {
+    transform: translate(0, 500px);
+  }
+}
+
+.btn {
+  height: 70px;
+  width: 120px;
+  background-color: rgb(33, 27, 219);
+  border: none;
+  margin-left: 694px;
+  color: white;
+  border-radius: 5px;
+  animation-name: button;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  animation-fill-mode: backwards;
+  font-size: 20px;
+}
+
+@keyframes button {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.1);
+    box-shadow: rgba(255, 13, 13, 0.747) 0px 5px 15px;
+  }
+}
+
+.crical {
+  height: 150px;
+  width: 150px;
+  border: 1px solid black;
+  margin: 50px auto;
+  animation-name: rotate;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
+  background-color: blueviolet;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(180deg);
+    border-radius: 50%;
+  }
+}
+
+.sum {
+  height: 500px;
+  width: 500px;
+  border: 2px solid black;
+  border-radius: 50%;
+  margin: 50px auto;
+  background-image: radial-gradient(circle, yellow, red);
+  animation-name: sun;
+  animation-duration: 5s;
+  animation-iteration-count: infinite;
+}
+
+.earth{
+  height: 150px;
+  width: 150px;
+  border: 2px double black;
+  border-radius: 50%;
+  background-image:radial-gradient(rgb(142, 142, 255),rgb(64, 255, 64));
+ }
+
+ @keyframes sun{
+  from{
+    transform: rotate(0deg);
+  } to {
+    transform: rotate(360deg);
+    
+  }
+ }
